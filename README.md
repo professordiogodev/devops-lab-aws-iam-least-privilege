@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | An AWS account where you are an administrator, and a private/incognito browser window |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=563c1d96" width="300" alt="A policy with Action star and Resource star lets a leaked key delete, start and read everything; the narrowed policy allows only reading the receipts bucket"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=d60926d5" width="300" alt="A policy with Action star and Resource star lets a leaked key delete, start and read everything; the narrowed policy allows only reading the receipts bucket"></p>
 
 An investors' security consultant found it three days before the deal: everyone shares one AWS password, written on a sticky note (Exhibit A). Fix identity by Friday, or the deal pauses. And Sam, the new intern, starts today. The CTO: *"Give Sam access to what Sam needs. Not a click more."* Later you meet Exhibit B, a leaked access key.
 
